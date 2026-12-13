@@ -2,6 +2,8 @@ name: Release Express app
 
 on:
   push:
+    branches:
+      - main
 
 jobs:
   build:
